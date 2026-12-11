@@ -14,7 +14,6 @@
     background-color: #b02a37;
 }
 
-/* Efecto suave al pasar el mouse sobre las tarjetas de productos */
 .producto-card {
     transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
