@@ -3,13 +3,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const mensajeConfirmacion = document.getElementById('mensajeConfirmacion');
     const inputFecha = document.getElementById('fecha');
 
-    // Bloquear fechas anteriores a hoy en el calendario
     if (inputFecha) {
         const hoy = new Date().toISOString().split('T')[0];
         inputFecha.setAttribute('min', hoy);
     }
 
-    // Manejar el envío del formulario de turnos
     if (formTurno) {
         formTurno.addEventListener('submit', (e) => {
             e.preventDefault();
